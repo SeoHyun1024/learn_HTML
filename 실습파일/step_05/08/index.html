@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
 ==============================================================
  STEP 5-8. CSS 로 읽기 좋은 표 (줄무늬 · hover · 정렬)
@@ -11,11 +11,36 @@
     <!-- 한글이 깨지지 않도록 UTF-8 (HTML 1-1 복습) -->
     <meta charset="UTF-8" />
     <title>표 만들기 8</title>
-    
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid #eb6434;
+      }
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        padding: 8px 15px;
+      }
+      thead th {
+        background-color: #3480eb;
+        color: white;
+      }
+      tbody tr:hover {
+        background-color: aquamarine;
+      }
+      .num {
+        text-align: right;
+      }
+    </style>
   </head>
   <body>
     <table>
-      <caption>코린이 카페 주문 내역</caption>
+      <caption>
+        코린이 카페 주문 내역
+      </caption>
       <thead>
         <tr>
           <th>메뉴</th>
@@ -54,7 +79,7 @@
       </tfoot>
     </table>
   </body>
-<!--
+  <!--
 ==============================================================
  ✏️ 스스로 해보기
    [과제 1] 줄무늬를 홀수 번째 행(odd)으로 바꿔 보세요.
@@ -62,5 +87,4 @@
    [과제 3] 마우스를 올린 행의 글자를 굵게 만들어 보세요.
    [과제 4] (도전) caption 을 표 아래로 옮겨 보세요. (힌트: caption-side)
 ==============================================================
--->
-</html>
+--></html>
