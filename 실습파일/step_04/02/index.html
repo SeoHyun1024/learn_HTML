@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
 ==============================================================
  STEP 4-2. 종합 실습 2 : 로그인 폼
@@ -23,11 +23,11 @@
   </head>
   <body>
     <!-- 제목 (2-1) -->
-    <h2>My Form</h2>
+    <h2>My Fox</h2>
     <!-- 이미지 (2-5) : 같은 폴더의 fox.jpg, 가로 150 세로 100 -->
     <img src="fox.jpg" alt="fox" width="150" height="100" />
     <!-- form (2-6, 2-8) : action="#" → 현재 페이지로 제출 (실습용) -->
-    <form action="/act/action" method="get">
+    <form action="#">
       <!-- div (2-3) : 블록 요소라서 '이름표 + 입력창' 한 쌍이 한 줄씩 배치됨 -->
       <div>
         <label for="username">Username :</label>
@@ -41,19 +41,14 @@
       </div>
       <!-- type="checkbox" : 체크 상자
            체크하고 제출하면 agreement=agreement (name=value) 가 전송됨 -->
-      <input
-        type="checkbox"
-        id="agreement"
-        name="agreement"
-        value="agreement"
-      />
+      <input type="checkbox" id="agreement" name="agreement" value="agreement" />
       <!-- label 을 클릭해도 체크박스가 체크됨 (for ↔ id 연결) -->
       <label for="agreement"> I'm not a robot.</label>
       <!-- 제출 버튼 : value 가 버튼 글자가 됨 -->
       <input type="submit" value="sign in" />
     </form>
   </body>
-<!--
+  <!--
 ==============================================================
  ✏️ 스스로 해보기
    [과제 1] 'I'm not a robot.' 글자를 클릭해 보세요. 체크박스는 어떻게 되나요?
@@ -61,5 +56,4 @@
    [과제 3] 이메일 입력칸(type="email")을 Password 아래에 추가해 보세요.
    [과제 4] (도전) 체크박스를 체크하지 않으면 제출되지 않도록 required 속성을 추가해 보세요.
 ==============================================================
--->
-</html>
+--></html>
