@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
 ==============================================================
  STEP 5-9. 종합 실습 : 주간 시간표
@@ -20,12 +20,52 @@
     <meta charset="UTF-8" />
     <title>표 만들기 9 - 주간 시간표</title>
     <style>
-     
+      caption {
+        font-size: xx-large;
+        padding-bottom: 12px;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid #473d3d;
+      }
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        padding: 16px 32px;
+        border: 1px solid #515c5e;
+        text-align: center;
+      }
+      thead th {
+        background-color: #b6efeb;
+      }
+      tbody th {
+        background-color: rgb(182, 174, 239);
+      }
+      .lunch {
+        background-color: beige;
+        color: rgb(233, 111, 223);
+      }
+      .project {
+        background-color: rgb(190, 206, 235);
+      }
+      .num {
+        text-align: center;
+      }
+      th:hover,
+      td:hover {
+        background-color: rgb(181, 219, 181);
+        outline: 2px solid crimson;
+      }
     </style>
   </head>
   <body>
     <table>
-      <caption>코딩 교실 주간 시간표</caption>
+      <caption>
+        코딩 교실 주간 시간표
+      </caption>
       <thead>
         <tr>
           <!-- scope="col" : 이 th 는 아래 '열' 의 제목 -->
@@ -75,7 +115,7 @@
       </tbody>
     </table>
   </body>
-<!--
+  <!--
 ==============================================================
  ✏️ 스스로 해보기
    [과제 1] 금요일(금) 열을 추가해 보세요. 점심시간의 colspan 은 몇으로 바꿔야 할까요?
@@ -83,5 +123,4 @@
    [과제 3] 내 실제 일주일 시간표(또는 운동 계획표)를 같은 방식으로 만들어 보세요.
    [과제 4] (도전) 오늘 요일 열만 다른 색이 되도록 class 를 이용해 꾸며 보세요.
 ==============================================================
--->
-</html>
+--></html>
